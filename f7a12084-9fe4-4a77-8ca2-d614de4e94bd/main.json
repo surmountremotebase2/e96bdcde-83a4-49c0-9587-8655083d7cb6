@@ -1,1 +1,1 @@
-{}
+{"groups": {}, "interval": "1day", "assets": ["VT", "DBMF"], "strategy": [{"type": "IF", "conditions": [{"type": "BINARY", "first": {"name": "MOMENTUM", "args": {"ticker": "VT", "length": "200"}, "advanced": {}}, "second": {"name": "MOMENTUM", "args": {"length": "200", "ticker": "DBMF"}}, "comp": ">", "operator": ""}], "if_action": {"type": "ACTION", "steps": [{"action": "allocation", "asset": "VT", "amount": "100"}]}, "else_action": {"type": "ACTION", "steps": [{"action": "allocation", "asset": "DBMF", "amount": "100"}]}}]}
